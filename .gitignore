@@ -1,0 +1,63 @@
+.gitignore# ================================
+# AI Bytez Dashboard - .gitignore
+# React / Node.js / TypeScript
+# ================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+build/
+dist/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+# Cache
+.eslintcache
+.cache/
+.turbo/
+.parcel-cache/
+
+# Testing
+coverage/
+.nyc_output/
+cypress/videos/
+cypress/screenshots/
+
+# Storybook
+storybook-static/
+
+# Analytics / API credentials
+secrets/
+*.pem
+*.key
+service-account*.json
+
+# Docker
+.dockerignore
+docker-compose.override.yml
